@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elara Voss — UI/UX &amp; Interaction Designer</title>
+  <meta name="description" content="Elara Voss is an independent UI/UX and interaction designer crafting digital products, design systems and immersive web experiences." />
+  <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23D9FF3D'/></svg>" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__name"><span>Elara</span><span class="preloader__name-accent">Voss</span></div>
+      <div class="preloader__count" id="preloaderCount">0</div>
+    </div>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__label"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a href="#hero" class="header__logo" data-scroll-to>
+      <span class="header__logo-mark"></span>
+      <span class="header__logo-text">E.Voss<sup>&reg;</sup></span>
+    </a>
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#work" data-scroll-to>Work</a>
+      <a href="#about" data-scroll-to>About</a>
+      <a href="#services" data-scroll-to>Services</a>
+      <a href="#contact" data-scroll-to>Contact</a>
+    </nav>
+    <div class="header__meta">
+      <span class="header__status"><i></i>Open for projects</span>
+    </div>
+    <button class="header__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="mobileMenu" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#work" data-scroll-to><em>01</em>Work</a>
+      <a href="#about" data-scroll-to><em>02</em>About</a>
+      <a href="#services" data-scroll-to><em>03</em>Services</a>
+      <a href="#contact" data-scroll-to><em>04</em>Contact</a>
+    </nav>
+    <div class="menu__footer">
+      <a href="mailto:hello@elaravoss.studio">hello@elaravoss.studio</a>
+      <p>Amsterdam, NL — <span data-local-time>00:00</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" id="webgl" aria-hidden="true"></canvas>
+      <div class="hero__content">
+        <p class="hero__kicker" data-reveal-line>UI/UX &amp; Interaction Designer — Portfolio 2026</p>
+        <h1 class="hero__title">
+          <span class="hero__line" data-split>Elara</span>
+          <span class="hero__line hero__line--accent" data-split>Voss</span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="hero__tagline" data-reveal-line>Designing interfaces<br />that feel inevitable.</p>
+          <div class="hero__meta" data-reveal-line>
+            <p>Based in Amsterdam,<br />working worldwide.</p>
+            <p>Previously @ Frame Studio<br />&amp; Soft Systems</p>
+          </div>
+        </div>
+      </div>
+      <a href="#work" class="hero__scroll" data-scroll-to aria-label="Scroll to work">
+        <span>Scroll</span>
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1v12M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Product Design</span><i>&#10022;</i>
+        <span>Interaction</span><i>&#10022;</i>
+        <span>Design Systems</span><i>&#10022;</i>
+        <span>Creative Direction</span><i>&#10022;</i>
+        <span>Prototyping</span><i>&#10022;</i>
+      </div>
+    </div>
+
+    <!-- Work -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <p class="section-head__label" data-reveal-line><span>01</span>Selected Work</p>
+        <h2 class="section-head__title" data-split>Projects with intent</h2>
+      </div>
+
+      <div class="work__list" id="workList">
+        <a href="#contact" class="work-item" data-scroll-to data-preview="assets/work-lumen.svg">
+          <figure class="work-item__media"><img src="assets/work-lumen.svg" alt="Lumen — banking app interface art" loading="lazy" /></figure>
+          <div class="work-item__row">
+            <span class="work-item__index">01</span>
+            <h3 class="work-item__title">Lumen</h3>
+            <p class="work-item__tags">Fintech &middot; Mobile App</p>
+            <span class="work-item__year">2026</span>
+          </div>
+        </a>
+        <a href="#contact" class="work-item" data-scroll-to data-preview="assets/work-aether.svg">
+          <figure class="work-item__media"><img src="assets/work-aether.svg" alt="Aether — spatial commerce interface art" loading="lazy" /></figure>
+          <div class="work-item__row">
+            <span class="work-item__index">02</span>
+            <h3 class="work-item__title">Aether</h3>
+            <p class="work-item__tags">Spatial Commerce &middot; WebGL</p>
+            <span class="work-item__year">2025</span>
+          </div>
+        </a>
+        <a href="#contact" class="work-item" data-scroll-to data-preview="assets/work-mono.svg">
+          <figure class="work-item__media"><img src="assets/work-mono.svg" alt="Mono — design system art" loading="lazy" /></figure>
+          <div class="work-item__row">
+            <span class="work-item__index">03</span>
+            <h3 class="work-item__title">Mono</h3>
+            <p class="work-item__tags">SaaS &middot; Design System</p>
+            <span class="work-item__year">2025</span>
+          </div>
+        </a>
+        <a href="#contact" class="work-item" data-scroll-to data-preview="assets/work-pulse.svg">
+          <figure class="work-item__media"><img src="assets/work-pulse.svg" alt="Pulse — wellness platform art" loading="lazy" /></figure>
+          <div class="work-item__row">
+            <span class="work-item__index">04</span>
+            <h3 class="work-item__title">Pulse</h3>
+            <p class="work-item__tags">Health &middot; Platform</p>
+            <span class="work-item__year">2024</span>
+          </div>
+        </a>
+        <a href="#contact" class="work-item" data-scroll-to data-preview="assets/work-orbit.svg">
+          <figure class="work-item__media"><img src="assets/work-orbit.svg" alt="Orbit — creative studio site art" loading="lazy" /></figure>
+          <div class="work-item__row">
+            <span class="work-item__index">05</span>
+            <h3 class="work-item__title">Orbit</h3>
+            <p class="work-item__tags">Studio &middot; Brand &amp; Web</p>
+            <span class="work-item__year">2024</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Floating hover preview (desktop) -->
+      <div class="work__preview" id="workPreview" aria-hidden="true"><img src="" alt="" id="workPreviewImg" /></div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="section-head">
+        <p class="section-head__label" data-reveal-line><span>02</span>About</p>
+      </div>
+      <p class="about__statement" id="aboutStatement">
+        I&rsquo;m a designer who believes the best interfaces disappear.
+        For eight years I&rsquo;ve helped startups and studios turn complex
+        products into experiences people describe as obvious &mdash;
+        the highest compliment design can earn.
+      </p>
+      <div class="about__grid">
+        <div class="about__stat" data-stat="8"><strong><span data-count>0</span>+</strong><span>Years of practice</span></div>
+        <div class="about__stat" data-stat="46"><strong><span data-count>0</span></strong><span>Projects shipped</span></div>
+        <div class="about__stat" data-stat="12"><strong><span data-count>0</span></strong><span>Design awards</span></div>
+        <div class="about__stat" data-stat="98"><strong><span data-count>0</span>%</strong><span>Clients returning</span></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <p class="section-head__label" data-reveal-line><span>03</span>Services</p>
+        <h2 class="section-head__title" data-split>What I do</h2>
+      </div>
+      <ul class="services__list">
+        <li class="service" data-reveal-item>
+          <span class="service__index">01</span>
+          <h3 class="service__name">Product Design</h3>
+          <p class="service__desc">End-to-end design of mobile and web products — from first sketch to a polished, dev-ready system in Figma.</p>
+        </li>
+        <li class="service" data-reveal-item>
+          <span class="service__index">02</span>
+          <h3 class="service__name">Interaction &amp; Motion</h3>
+          <p class="service__desc">Micro-interactions, motion language and prototypes that make products feel alive — not just usable.</p>
+        </li>
+        <li class="service" data-reveal-item>
+          <span class="service__index">03</span>
+          <h3 class="service__name">Design Systems</h3>
+          <p class="service__desc">Token-based, scalable systems that keep teams fast and products coherent as they grow.</p>
+        </li>
+        <li class="service" data-reveal-item>
+          <span class="service__index">04</span>
+          <h3 class="service__name">Creative Web</h3>
+          <p class="service__desc">Award-grade marketing sites and immersive WebGL experiences, designed and art-directed.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer class="contact" id="contact">
+      <p class="contact__label" data-reveal-line><span>04</span>Contact</p>
+      <h2 class="contact__title">
+        <span data-split>Let&rsquo;s make</span>
+        <span class="contact__title-accent" data-split>something rare</span>
+      </h2>
+      <a href="mailto:hello@elaravoss.studio" class="contact__cta" data-magnetic data-cursor="Say hi">
+        <span>hello@elaravoss.studio</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+      <div class="contact__footer">
+        <p>&copy; 2026 Elara Voss</p>
+        <nav class="contact__socials" aria-label="Social links">
+          <a href="#" rel="noopener">Dribbble</a>
+          <a href="#" rel="noopener">LinkedIn</a>
+          <a href="#" rel="noopener">X</a>
+          <a href="#" rel="noopener">Read.cv</a>
+        </nav>
+        <p>Amsterdam — <span data-local-time>00:00</span></p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/ScrollToPlugin.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script type="module" src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
