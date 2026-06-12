@@ -2,42 +2,7 @@
    Elara Voss — Portfolio
    ============================================================ */
 
-@font-face {
-  font-family: "Syne";
-  src: url("../assets/fonts/syne-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Syne";
-  src: url("../assets/fonts/syne-latin-700-normal.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Syne";
-  src: url("../assets/fonts/syne-latin-800-normal.woff2") format("woff2");
-  font-weight: 800;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../assets/fonts/space-grotesk-latin-300-normal.woff2") format("woff2");
-  font-weight: 300;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");
-  font-weight: 500;
-  font-display: swap;
-}
+/* @font-face rules live in fonts.css (inlined woff2 data URIs) */
 
 :root {
   --ink: #0a0a0c;

@@ -26,7 +26,7 @@ Then open http://localhost:8080.
 - **Lenis** — smooth scrolling, driven by GSAP's ticker.
 - **Custom cursor, magnetic CTA, floating work previews** — desktop
   (fine-pointer) only; mobile gets inline project art and a full-screen menu.
-- **Self-hosted fonts** — Syne and Space Grotesk (woff2, via Fontsource).
+- **Self-hosted fonts** — Syne and Space Grotesk (Fontsource woff2, inlined as data URIs).
 - All libraries are vendored in `vendor/`; the site works fully offline.
 
 ## Accessibility & performance notes
@@ -39,9 +39,10 @@ Then open http://localhost:8080.
 
 ```
 index.html        Markup
+css/fonts.css     Inlined webfonts (data URIs)
 css/style.css     Design system + layout
 js/main.js        Interactions and scroll choreography (GSAP/Lenis)
 js/scene.js       Hero WebGL scene (Three.js, ES module)
-assets/           Fonts and project artwork (SVG)
+assets/           Project artwork (SVG)
 vendor/           gsap, ScrollTrigger, ScrollToPlugin, lenis, three
 ```
